@@ -8,8 +8,3 @@ data/
 # Training artifacts and weights
 checkpoints/
 pth/
-
-# Generated outputs
-eval_results/
-result/
-
