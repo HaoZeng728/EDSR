@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Datasets
+data/
+
+# Training artifacts and weights
+checkpoints/
+pth/
+
+# Generated outputs
+eval_results/
+result/
+
